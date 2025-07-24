@@ -76,7 +76,7 @@ class WebHIDBarcodeScanner {
 	async reconnect(previousDevice) {
 		let devices = await navigator.hid.getDevices();
 		
-		if (previousDevice.vendorId && previousDevice.productId) {
+		if (previousDevice && previousDevice.vendorId && previousDevice.productId) {
             devices = devices.filter(device => {
                 return device.vendorId == previousDevice.vendorId && device.productId == previousDevice.productId;
             });
