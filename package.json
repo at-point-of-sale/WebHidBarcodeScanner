@@ -2,7 +2,9 @@
   "name": "@point-of-sale/webhid-barcode-scanner",
   "version": "1.2.2",
   "type": "module",
+  "types": "./index.d.ts",
   "exports": {
+    "types": "./index.d.ts",
     "browser": {
       "import": "./dist/webhid-barcode-scanner.esm.js",
       "require": "./dist/webhid-barcode-scanner.umd.js",
@@ -40,7 +42,8 @@
     "link": "npm link @point-of-sale/barcode-parser"
   },
   "files": [
-    "dist"
+    "dist",
+    "index.d.ts"
   ],
   "dependencies": {
     "@point-of-sale/barcode-parser": "^1.0.3"
